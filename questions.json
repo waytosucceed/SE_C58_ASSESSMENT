@@ -1,0 +1,431 @@
+{
+  "heading": "SE6_MockTest-II",
+  "topics": [
+    {
+      "heading": "MockTest-II",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": "Ben is preparing a summer fruit punch. He pours some mango juice into a measuring jug, as shown:<br><img width='30%' src='./assests/images/1.png'><br> He then adds 6 times as much pineapple juice.<br> How much drink does he make in total?",
+          "options": [
+            { "text": "400 mL" },
+            { "text": "525 mL" },
+            { "text": "900 mL" },
+            { "text": "1050 mL" },
+            { "text": "1500 mL" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 2,
+          "question": "Each of the numbers 1 to 5 is placed in this number cross so the total \"across\" equals the total \"down\".<br><img width='40%' src='./assests/images/2.png'><br> Which number cannot go in the @ spot?",
+          "options": [
+            { "text": "1" },
+            { "text": "2" },
+            { "text": "3" },
+            { "text": "4" },
+            { "text": "5" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 3,
+          "question": "Zara wanted to multiply 0.6 × 18.4 on her calculator, but her decimal point key didn’t work. Instead, she calculated: 6 × 184 = 1104.<br> What is the correct result of 0.6 × 18.4?",
+          "options": [
+            { "text": "0.01104" },
+            { "text": "0.1104" },
+            { "text": "1.104" },
+            { "text": "11.04" },
+            { "text": "110.4" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 4,
+          "question": "A millisecond is one-thousandth of a second. Imagine a \"milliyear\" is one-thousandth of a year.<br> Which time span is closest to a milliyear?",
+          "options": [
+            { "text": "10 hours" },
+            { "text": "10 days" },
+            { "text": "1 hour" },
+            { "text": "1 day" },
+            { "text": "1 week" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 5,
+          "question": "Which of these are nets of a square-based pyramid?<br><img width='40%' src='./assests/images/3.png'><br>",
+          "options": [
+            { "text": "1 only" },
+            { "text": "2 only" },
+            { "text": "1 and 2 only" },
+            { "text": "1 and 3 only" },
+            { "text": "2 and 3 only" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 6,
+          "question": "Lena is baking breadsticks for a large event. She has a dough strip that’s 75.5 meters long.<br> Each breadstick needs to be 2.5 meters of dough.<br> How much dough will be left over?",
+          "options": [
+            { "text": "0.05 meters" },
+            { "text": "1 meter" },
+            { "text": "0.5 meters" },
+            { "text": "1.5 meters" },
+            { "text": "2 meters" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 7,
+          "question": "Lena is designing a custom lock code for her digital safe using four digits.<br> She sets the first digit as 3 and the third digit as 7. The second and fourth digits are a secret.<br>Later, Lena decides to swap the first and third digits, so the first digit becomes 7 and the third becomes 3, while keeping the other two digits the same.<br>By how much does the number increase after the swap?",
+          "options": [
+            { "text": "3960" },
+            { "text": "3970" },
+            { "text": "3996" },
+            { "text": "4032" },
+            { "text": "2357" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 8,
+          "question": "Sophie is designing a poster and is choosing from the following font sizes (in cm): 0.31, 0.45, 0.21, 0.54, 0.41, 0.27, 0.39.<br>She wants to use the font size that is right in the middle when all the sizes are arranged from smallest to largest.<br> Which font size should Sophie choose?",
+          "options": [
+            { "text": "0.31" },
+            { "text": "0.41" },
+            { "text": "0.39" },
+            { "text": "0.27" },
+            { "text": "0.45" }
+          ],
+          "answer": 2
+        },
+        {
+          "questionNo": 9,
+          "question": "A garden fence encloses a rectangular patch of land with a total perimeter of 24 cm. The gardener wants the sides of the garden to be whole numbers. What is the smallest possible area this garden can have?",
+          "options": [
+            { "text": "10 cm²" },
+            { "text": "11 cm²" },
+            { "text": "24 cm²" },
+            { "text": "36 cm²" },
+            { "text": "50 cm²" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 10,
+          "question": "My younger brother is 10 years old. My dad is x years old. One third of my dad’s age minus 2 equals my brother’s age.<br> How old is my dad?",
+          "options": [
+            { "text": "30" },
+            { "text": "33" },
+            { "text": "34" },
+            { "text": "36" },
+            { "text": "40" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 11,
+          "question": "Three different paint mixtures are made using red paint and blue paint.<ul><li>Mixture A has a red to blue ratio of 2:3.</li><li>Mixture B has a red to blue ratio of 4:6.</li><li>Mixture C has a red to blue ratio of 6:10.</li></ul> Which of the following statements is true?",
+          "options": [
+            { "text": "Only Mixture A and Mixture B have equivalent ratios." },
+            { "text": "Only Mixture B and Mixture C have equivalent ratios." },
+            { "text": "Only Mixture A and Mixture C have equivalent ratios." },
+            { "text": "All three mixtures have equivalent ratios." },
+            { "text": "None of these" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 12,
+          "question": "A chemist is working on a cleaning solution made by mixing two chemicals, A and B, in the ratio 3:2. <br>Later, 20% of the solution accidentally spills out. The chemist replaces the lost amount entirely with chemical B.Assuming the total amount of solution is 100 units. What is the new percentage of chemical A in the solution?",
+          "options": [
+            { "text": "40%" },
+            { "text": "48%" },
+            { "text": "50%" },
+            { "text": "60%" },
+            { "text": "70%" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 13,
+          "question": "A rumor begins spreading in a school. On the first day, 2 students heard it. Each day, every student who knows the rumor tells three more students.  How many students will have heard the rumor after 7 days?",
+          "options": [
+            { "text": "2 × 3⁷" },
+            { "text": "2 × 7" },
+            { "text": "2 × 7³" },
+            { "text": "7 × 2³" },
+            { "text": "None of the above" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 14,
+          "question": "The rectangle has 2 identical squares inside it. What fraction of the rectangle is shaded?<br><img width='40%' src='./assests/images/4.png'><br>",
+          "options": [
+            { "text": "½" },
+            { "text": "¼" },
+            { "text": "⅔" },
+            { "text": "⅓" },
+            { "text": "¾" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 15,
+          "question": "The ratio of ages of a mother and her daughter is 7:2. After 10 years, the ratio will become 9:4. What is the present age of the daughter?",
+          "options": [
+            { "text": "14" },
+            { "text": "13" },
+            { "text": "11" },
+            { "text": "10" },
+            { "text": "8" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 16,
+          "question": "What is the measure of the angle shaded in the below figure?<br><img width='50%' src='./assests/images/5.png'><br>",
+          "options": [
+            { "text": "90°" },
+            { "text": "85°" },
+            { "text": "75°" },
+            { "text": "65°" },
+            { "text": "50°" }
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 17,
+          "question": "Which of the following squares must be shaded so that the given figure will then have rotational symmetry of order 2?<br><img width='30%' src='./assests/images/6.png'><br>",
+          "options": [
+            { "text": "1 and 3" },
+            { "text": "2 and 3" },
+            { "text": "5 only" },
+            { "text": "2 only" },
+            { "text": "1 and 5" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 18,
+          "question": "Find the perimeter of the given figure.<br><img width='40%' src='./assests/images/7.png'><br>",
+          "options": [
+            { "text": "26 cm" },
+            { "text": "32 cm" },
+            { "text": "38 cm" },
+            { "text": "44 cm" },
+            { "text": "56 cm" }
+          ],
+          "answer": 4
+        },
+        {
+          "questionNo": 19,
+          "question": "Michal, Hala, Weonika and Oksana are friends.<ul><li>Michal is taller than Hala.</li><li>Hala is shorter than Oksana.</li><li>Weronika is as tall as Michal.</li><li>Oksana is taller than Weronika.</li><li>Oksana is taller than Michal.</li></ul> Who is the tallest?",
+          "options": [
+            { "text": "Hala" },
+            { "text": "Michal" },
+            { "text": "Weronika" },
+            { "text": "Oksana" },
+            { "text": "Insufficient information" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 20,
+          "question": "Layla is designing a picture frame for her art project. She starts with a large rectangular cardboard sheet. To turn it into a frame, she cuts out a smaller rectangle in the center of the cardboard, which is where the picture will go. The frame she made is shown below. She wants to paint only the outer part of the frame that is visible in the diagram below.<br><img width='40%' src='./assests/images/8.png'><br> What is the area of the cardboard Layla will paint?",
+          "options": [
+            { "text": "80 in²" },
+            { "text": "88 in²" },
+            { "text": "96 in²" },
+            { "text": "100 in²" },
+            { "text": "120 in²" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 21,
+          "question": "A teacher brought 5 pies for a class celebration.<br>Alex had 5/7 of a pie. <br>Bella had 9/7 of a pie.<br>Carlos had 4/7 of a pie.<br>The teacher ate all the rest.<br>How much less pie did Alex eat than the teacher?",
+          "options": [
+            { "text": "5/7" },
+            { "text": "9/7" },
+            { "text": "11/7" },
+            { "text": "12/7" },
+            { "text": "15/7" }
+          ],
+          "answer": 3
+        },
+        {
+          "questionNo": 22,
+          "question": "A robotic vacuum is cleaning around the edges of a regular pentagon-shaped room. It begins at corner O and moves 31% of the total perimeter in a clockwise direction.<br><img width='40%' src='./assests/images/9.png'><br> Which side of the room is it currently cleaning?",
+          "options": [
+            { "text": "Side A" },
+            { "text": "Side B" },
+            { "text": "Side C" },
+            { "text": "Side D" },
+            { "text": "Side E" }
+          ],
+          "answer": 1
+        },
+        {
+          "questionNo": 23,
+          "question": "This 5 by 5 grid has points labeled M and N on it. Sam  wants to stand on a square that is equidistant from both M and N. How many squares on the grid allow Sam to do this?<br><img width='30%' src='./assests/images/10.png'><br>",
+          "options": [
+            { "text": "1" },
+            { "text": "3" },
+            { "text": "4" },
+            { "text": "5" },
+            { "text": "6" }
+          ],
+          "answer": 3
+        },
+          {
+            "questionNo": 24,
+            "question": "Observe the given diagram carefully and determine the number of lines of symmetry.<br><img width='30%' src='./assests/images/11.png'><br>",
+            "options": [
+              { "text": "0" },
+              { "text": "1" },
+              { "text": "2" },
+              { "text": "3" },
+              { "text": "4" }
+            ],
+            "answer": 1
+          },
+          {
+            "questionNo": 25,
+            "question": "A pattern follows this repeating sequence.<br><img width='80%' src='./assests/images/12.png'><br> What are the 73rd and 74th shapes in the pattern?",
+            "options": [
+              { "image": "./assests/option/1.png" },
+              {"image": "./assests/option/2.png" },
+              { "image": "./assests/option/3.png" },
+              { "image": "./assests/option/4.png" },
+              { "image": "./assests/option/5.png" }
+            ],
+            "answer": 0
+          },
+          {
+            "questionNo": 26,
+            "question": "A delivery van can travel at 48 km/h when it’s driving continuously. However, due to traffic, loading and unloading packages, its actual average speed drops to 40 km/h during the day. <br>For how many minutes per hour is the van not moving?",
+            "options": [
+              { "text": "18 minutes" },
+              { "text": "16 minutes" },
+              { "text": "14 minutes" },
+              { "text": "12 minutes" },
+              { "text": "10 minutes" }
+            ],
+            "answer": 4
+          },
+          {
+            "questionNo": 27,
+            "question": "Two friends, Maya and Zara, are cycling around the rectangular field shown below during their morning exercise.<br><img width='40%' src='./assests/images/13.png'><br>They both start from the same corner and ride along the boundary of the field. Maya cycles at a speed of 300 meters per minute, while Zara cycles at 200 meters per minute.<br>After how many minutes will Maya have cycled one full round more than Zara?",
+            "options": [
+              { "text": "36 minutes" },
+              { "text": "32 minutes" },
+              { "text": "24 minutes" },
+              { "text": "12 minutes" },
+              { "text": "6 minutes" }
+            ],
+            "answer": 4
+          },
+          {
+            "questionNo": 28,
+            "question": "A cyclist is pedaling east at 50 km/h, while a skateboarder is heading west at 30 km/h.<br>A squirrel between them is running on the roadside at 5 km/h as shown below. <br><img width='40%' src='./assests/images/14.png'><br>What is the squirrel’s speed relative to the cyclist?",
+            "options": [
+              { "text": "25 km/h" },
+              { "text": "35 km/h" },
+              { "text": "45 km/h" },
+              { "text": "55 km/h" },
+              { "text": "65 km/h" }
+            ],
+            "answer": 2
+          },
+          {
+            "questionNo": 29,
+            "question": "Which of the following can be folded into a triangular prism?<br><img width='50%' src='./assests/images/15.png'><br>",
+            "options": [
+              { "text": "drawing 1 only" },
+              { "text": "drawing 2 only" },
+              { "text": "drawings 1 and 2 only" },
+              { "text": "drawings 2 and 3 only" },
+              { "text": "drawings 1 and 3 only" }
+            ],
+            "answer": 4
+          },
+          {
+            "questionNo": 30,
+            "question": "Jason is painting a cardboard prism for his school project. He unfolds the shape to paint each face individually. After painting all the outer surfaces, he calculates the total area he covered.<br>If the total painted area from the unfolded net of the prism is shown below, what is the total area that Jason has painted?<br><img width='40%' src='./assests/images/16.png'><br>",
+            "options": [
+              { "text": "160 cm²" },
+              { "text": "220 cm²" },
+              { "text": "260 cm²" },
+              { "text": "300 cm²" },
+              { "text": "350 cm²" }
+            ],
+            "answer": 1
+          },
+          {
+            "questionNo": 31,
+            "question": "A cooking club had 6 members, and on average, each member brought 15 ingredients to the group cooking session. After one member left the club, the new average number of ingredients brought by the remaining members dropped to 13.<br>What was the number of ingredients brought by the member who left?",
+            "options": [
+              { "text": "18" },
+              { "text": "20" },
+              { "text": "25" },
+              { "text": "30" },
+              { "text": "35" }
+            ],
+            "answer": 2
+          },
+          {
+            "questionNo": 32,
+            "question": "Riverdale Museum tracks visitor numbers for both families and individuals over several years.<br><img width='40%' src='./assests/images/17.png'><br> By how much did family visits increase from 2018 to 2021, compared to individual visits?",
+            "options": [
+              { "text": "Family visits increased by three times as much as individual visits" },
+              { "text": "Family visits increased by twice as much as individual visits" },
+              { "text": "Family visits increased by four times as much as individual visits" },
+              { "text": "Family and individual visits increased by the same amount" },
+              { "text": "None of the above" }
+            ],
+            "answer": 0
+          },
+          {
+            "questionNo": 33,
+            "question": "In a music club survey of 125 members:<ul><li>66 people enjoy playing the guitar.</li><li>35 people enjoy playing the piano.</li><li>40 people don’t enjoy either instrument.</li></ul> How many members enjoy both guitar and piano?",
+            "options": [
+              { "text": "28" },
+              { "text": "22" },
+              { "text": "20" },
+              { "text": "16" }
+            ],
+            "answer": 3
+          },
+          {
+            "questionNo": 34,
+            "question": "At a summer talent camp, students were grouped based on their interests in three areas.<br>A Venn diagram was created to show how many students belonged to each group, including overlaps.<br><img width='40%' src='./assests/images/18.png'><br>Which section of the diagram shows the students who are both Players and Artists but not Scientists?",
+            "options": [
+              { "text": "F" },
+              { "text": "B" },
+              { "text": "B + H" },
+              { "text": "G" },
+              { "text": "F + G" }
+            ],
+            "answer": 2
+          },
+          {
+            "questionNo": 35,
+            "question": "The spinner given below has the inner ring divided into equal sections.<br><img width='35%' src='./assests/images/19.png'><br> What is the probability of getting a 2 or 7?",
+            "options": [
+              { "text": "1/3" },
+              { "text": "1/12" },
+              { "text": "3/8" },
+              { "text": "1/4" },
+              { "text": "2/3" }
+            ],
+            "answer": 4
+          }
+                
+      ]
+      
+    }
+  ]
+}
